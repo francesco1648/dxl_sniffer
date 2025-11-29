@@ -1,0 +1,17 @@
+[
+  {
+    "Sourcefile": null,
+    "Include": "",
+    "Includepath": "C:\\Users\\franc\\AppData\\Local\\Arduino15\\packages\\rp2040\\hardware\\rp2040\\4.6.1\\cores\\rp2040"
+  },
+  {
+    "Sourcefile": null,
+    "Include": "",
+    "Includepath": "C:\\Users\\franc\\AppData\\Local\\Arduino15\\packages\\rp2040\\hardware\\rp2040\\4.6.1\\variants\\rpipico"
+  },
+  {
+    "Sourcefile": "C:\\Users\\franc\\Desktop\\isaac\\isaac-repos\\dxl_sniffer\\build\\sketch\\dxl_sniffer.ino.cpp",
+    "Include": "",
+    "Includepath": null
+  }
+]
